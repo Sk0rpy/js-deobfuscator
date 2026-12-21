@@ -26,7 +26,7 @@
     "@unocss/nuxt": "^66.7.5",
     "@unocss/transformer-variant-group": "^66.7.5",
     "@vueuse/nuxt": "^14.4.0",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.6.4",
     "nuxt-monaco-editor": "^1.4.1",
     "unocss": "^66.7.5",
     "vite-plugin-node-polyfills": "^0.28.0",
